@@ -1,1 +1,2 @@
 to jest repozytorium git student b
+stworzone do labolatorium
